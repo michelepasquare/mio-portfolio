@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>{% block titolo %}CHALET PARADISE BEACH{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='Style_Progetto.css') }}">
+</head>
+<body>
+
+    <div class="intestazione">
+        <h1>{% block intestazione %}CHALET PARADISE BEACH{% endblock %}</h1>
+    </div>
+
+    <div class="indice">
+        {% for voce in voci_menu %}
+            <a href="{{ url_for(voce.endpoint) }}" class="voce">{{ voce.nome }}</a>
+        {% endfor %}
+    </div>
+
+    {% block contenuto %}{% endblock %}
+
+    <div class="piede">© Chalet Paradise Beach</div>
+
+</body>
+</html>
