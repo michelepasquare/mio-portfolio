@@ -19,6 +19,17 @@
             <img src="{{ url_for('static', filename='bar.jpg') }}" alt="immagine" class="menu-img">
             <span class="menu-testo">BAR</span>
         </a>
+        <div class="prenotazione">
+            <h2>PRENOTA UN TAVOLO</h2>
+
+            <form action="/" method="POST">
+            Nome: <input type="text" name="nome" required>
+            Persone: <input type="number" name="persone" required>
+            <input type="submit" value="Prenota">
+            </form>
+
+            <p><strong>{{ messaggio }}</strong></p>
+        </div>
     </div>
 </div>
 {% endblock %}

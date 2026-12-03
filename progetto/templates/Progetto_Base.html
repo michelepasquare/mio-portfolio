@@ -13,7 +13,7 @@
 
     <div class="indice">
         {% for voce in voci_menu %}
-            <a href="{{ url_for(voce.endpoint) }}" class="voce">{{ voce.nome }}</a>
+            <a href="{{ voce.url }}" class="voce">{{ voce.nome }}</a>
         {% endfor %}
     </div>
 
