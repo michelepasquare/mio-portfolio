@@ -14,7 +14,7 @@ def home():
     if request.method == "POST":
         nome = request.form["nome"]
         persone = request.form["persone"]
-        messaggio = "Grazie " + nome + ", tavolo prenotato per " + persone + " persone!"
+        messaggio = nome + ", tavolo prenotato per " + persone + " persone"
     
     return render_template("Progetto_Index.html", voci_menu=voci_menu, messaggio=messaggio)
 
